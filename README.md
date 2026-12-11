@@ -1,4 +1,4 @@
-# Student Portfolio Repository – ITAI 2373
+# EsbeideIbarra Portfolio Repository – ITAI 2373
 **Esbeide Ibarra** · ITAI 2373: Natural Language Processing
 
 This repository is my portfolio for ITAI 2373. It holds my two major course projects:
@@ -9,7 +9,7 @@ Processing (NLP) to analyze BBC news articles and were built in Google Colab wit
 ## Repository Contents
 
 ```
-ITAI2373-Student-Portfolio-Repository/
+ITAI2373-EsbeideIbarra-Portfolio-Repository/
 ├── README.md                     ← you are here
 ├── ITAI2373-NewsBot-Midterm/
 │   ├── README.md
@@ -74,4 +74,3 @@ for how to download it with the Kaggle API.
 ## About
 I completed both projects individually as part of ITAI 2373. Each project folder has
 its own README with more details.
-# Student-Portfolio-Repository
